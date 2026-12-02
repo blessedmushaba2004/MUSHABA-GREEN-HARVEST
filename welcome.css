@@ -1,0 +1,416 @@
+body{
+    transition: ease-in-out 0.5s ;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: transparent;
+    align-items: center;
+    background-color: rgb(3, 3, 3);
+    .logo{
+       h1{
+        color: green;
+            font-size: 40px;
+            padding-left: 30px;
+            text-decoration: underline;
+        }
+         span{color: yellow;text-decoration: underline;}
+    }
+    nav{
+        display: flex;
+        align-items: center;
+        a{
+            color: green;
+            text-decoration: none;
+            padding-right: 39px;
+            padding-left: 39px;
+            font-size: 1rem;
+            font-weight: bolder;
+        }
+       
+        
+    }
+    
+    a:hover{font-size: 15px; transition: ease-in-out 0.3s;
+        text-decoration: underline yellow 3px;color: green;
+}
+.toggle{
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: transparent;
+    height: 22px;
+    width: 60px;
+    padding-right: 18px;
+    cursor: pointer;
+    border-radius: 30px;
+    
+    
+    span{
+    width: 100%;
+    height: 3px;
+    background-color:green;
+    border-radius: 1px;
+    cursor: pointer;
+    }
+    
+}
+    
+ button{
+      background-color:green;
+    padding-right:20px;
+    padding-left: 20px;
+    padding-top: 3px;
+    margin-right: 20px;
+    border:none;
+    border-radius: 12px;
+    padding-bottom: 3px;
+    
+    align-items: center;
+      color: whitesmoke;
+      img{height: 20px;width: 20px;padding-right: 2px;}
+        }
+}
+button:hover{
+    background-color:whitesmoke;
+
+    color: green;
+    transition: ease-in-out 0.3s;
+    
+}
+@media screen and (max-width:600px) {
+    header{
+        .logo h1{
+            font-size: 25px;
+        }
+        .nav{
+           display:none;
+           flex-direction: column;   
+           justify-content: center;
+           background-color:black;
+           align-items: center;
+           gap: 20px;
+           position: absolute;
+           top: 53px;
+           right: 0px;
+           padding: 10px 0;
+           cursor: pointer;
+           border-bottom-left-radius:9px ;
+           box-shadow: 0px 3px 3px black ;
+           .links:hover{
+            background-color: hsla(0, 1%, 86%, 0.425);
+            border-radius: 1mm;
+            cursor: pointer;
+            text-decoration: none;
+           }
+           
+           .links{
+            color: whitesmoke;
+            font-size: 20px;
+            margin-right: 20px;
+            cursor: pointer;
+            align-items: center;
+
+           }
+        }
+        button{
+            flex-direction: row;
+            margin-bottom: 12px;
+            margin-top: 12px;
+        }
+        
+       .toggle{
+        display: flex;
+        float: right;
+        margin-right: 12px;
+       }
+    }
+    
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    background-image: url(./IMG-20250319-WA0052.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;   
+    height: fit-content;
+    .left{
+         background: linear-gradient(to right,rgb(0, 0, 0) , rgba(128, 128, 128, 0.021));       
+         h1{
+        color: whitesmoke;
+        font-size: 50px;
+        padding-left: 70px;
+        padding-top: 50px;
+       }
+       h3{color: whitesmoke;padding-left: 70px;padding-top: 20px;}
+       p{
+        color: whitesmoke;
+        padding-left: 70px;
+        padding-right: 10px;
+        font-size: 16px;
+        font-weight: 500;
+        font-family: sans-serif;
+    }
+    }
+    button{
+        background-color: green;
+        border: none;
+        border-radius: 5px;
+        color: whitesmoke;
+        font-weight: bold;
+        margin-left: 90px;
+        padding: 8px;
+        text-align: center;
+        margin-bottom: 20px;
+        span{color: yellow;}
+        transition-duration:0.3s ;
+        a{color: whitesmoke;text-decoration: none;}
+    }
+    button:hover{
+        padding-left:45px ;
+        padding-right: 45px;
+    }
+    button:active{background-color: whitesmoke;
+        color: green;span{display: none;}border: 3px solid green;}
+}
+@media screen and (max-width:600px) {
+    .hero{
+        
+        .left{
+            h1{padding-left: 12px;}
+            h3{padding-left: 12px;}
+            p{padding-left: 12px;}
+        }
+        button{
+            padding-left: 40px;
+            padding-right: 40px;
+            margin-left: 18px;
+            
+        }
+    }
+}
+
+.catalog{
+    background-color: rgba(0, 128, 0, 0.288);
+    .top{display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        #our{
+        text-align: center;
+        font-size: 40px;
+        padding-top: 50px;
+        color: green;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: bolder;
+        padding-left: 70px;
+        padding-bottom: 30px;
+    }
+    button{
+        border: 2px solid green;
+        border-radius: 13px;
+        padding-left: 15px;
+        padding-right: 15px;
+        color:green;   
+        margin-right: 53px;
+        margin-top: 23px;     
+    }
+    a{color: green;text-decoration: none;}
+    button:hover{
+        background-color: green;
+        transition: ease-in 0.4s;
+        a{color: white;}
+    }
+    }
+    .product-grid{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 70px;
+        
+        .card{
+            border-radius: 17px;
+            border:0.2px solid gray;
+            background-color:whitesmoke;
+            
+
+            img{
+            height: 30vh;
+            width: auto;
+            border-radius: 12px ;
+            border-bottom-left-radius: 1px;
+            border-bottom-right-radius:1px;
+            
+        }
+        
+        .dropdown button{
+            border: none;
+            cursor: pointer;
+            background-color: transparent;
+            .lin{color: #65D900;}
+            .lin:hover{color: green;}
+        }
+        .dropdown a{
+            display: block;
+            color: black;
+            text-decoration: none;
+
+        }
+        .dropdown .content{
+            display: none;
+            position: absolute ;
+            bottom: 40px;
+            background-color: hsl(0, 0%, 80%);
+            min-width: 100px;
+            box-shadow: 2px 2px 5px hsl(0, 0%, 0%,0.8);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .dropdown:hover .content {
+            display:block;
+        }
+        h3{
+            color: green;  
+            font-size: 25px;
+            padding-left:10px;
+            font-family: serif;
+            font-weight: bolder;
+        }
+        h5{
+            font-size: 16px;padding-left: 12px;
+            padding-right: 12px;color: hsl(120, 100%, 30%);
+            padding-top: 12px;
+            background-color: rgba(0, 0, 0, 0.671);
+            border-radius: 12px;
+            padding-bottom: 15px;
+        }
+        p{
+            padding-left: 10px;
+        }
+        a{
+            text-decoration: none;
+            padding-left: 15px;
+            padding-bottom: 10px;
+            padding-right: 15px;
+            color:#65D900
+            
+        }
+        .but{color: #65D900;}
+        .price{color: green;}
+        a:hover{
+            background-color: hsl(0, 0%, 70%) ;
+            border-radius: 15px;
+            transition: ease-in-out 0.3s;
+            font-size: 18px;
+        }
+        }
+       
+    }
+    
+}
+@media screen and (max-width:600px) {
+.catalog .top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+    h3{
+        margin-right: 55px;
+    }
+    button{
+        font-size: 22px;
+        margin-left:50px;
+        margin-bottom: 20px;
+    }
+}
+    .product-grid{
+        display: flex;
+        flex-wrap: nowrap;
+        overflow: auto;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: 15px;
+        scroll-snap-type: x manda;
+        touch-action: pan-x pan-y;
+        -webkit-overflow-scrolling: touch;
+        
+    }
+    .card{
+        flex: 0 0 85%;
+        max-width: auto;
+        box-sizing:content-box;
+        scroll-snap-align: start;
+    }
+    .card img{
+        width:auto;
+        height: 180px;
+        padding-right: 26px;
+    
+    }
+    
+}
+.last{
+    footer{justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: green;
+    padding-left: 10px;
+    padding-right: 10px;
+    h4{font-size: 15px;align-items: center;color: whitesmoke;}
+    button{
+        background-color: greenyellow;
+        border: none;
+        border-radius: 15px;
+    }
+}
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hsl(0, 0%, 11%);
+    h1{color: green;padding-left: 15px;}
+    span{color: yellow;text-decoration: underline yellow;}
+    a{color: green; text-decoration: none;padding-left: 12px;padding-right: 12px;font-weight: bolder;}
+    a:hover{
+        color: green;
+        font-size: 18px;
+        text-decoration: underline 4px yellow;
+        transition-duration: 0.3s;
+    }
+    
+}
+#socials{
+    padding-right: 20px;
+    margin-right: 20px;
+}
+@media screen and (max-width:600px) {
+    .last{
+        display: flex;
+        flex-direction: row;
+        align-items: start;
+        button{display: none;}
+        h4{
+            padding-right: 18px;
+            padding-top: 20px;
+            img{height: 15px;}
+            img:hover{height: 18px;}
+        }
+    
+    }
+    #socials{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 15px 0;
+    
+    }
+
+    .navs{display: none;}
+}
